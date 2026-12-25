@@ -1,0 +1,6 @@
+Chunk ID: P09_chunk
+Policy ID: P09
+Title: Account and Mobile Number Changes
+
+## P09 - Account and Mobile Number Changes
+The registered mobile number can be changed from the account settings after verifying a one-time password sent to the existing number. Accounts locked after repeated failed sign-in attempts are unlocked after identity verification.

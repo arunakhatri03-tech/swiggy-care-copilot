@@ -1,0 +1,6 @@
+Chunk ID: P08_chunk
+Policy ID: P08
+Title: Promo Codes and Discounts
+
+## P08 - Promo Codes and Discounts
+Only one promo code can be applied to an order. Expired or minimum-value-not-met codes are rejected at checkout. Discounts are not combinable with wallet cashback offers.

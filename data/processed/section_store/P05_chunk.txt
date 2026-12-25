@@ -1,0 +1,6 @@
+Chunk ID: P05_chunk
+Policy ID: P05
+Title: Failed Payments with Amount Deducted
+
+## P05 - Failed Payments with Amount Deducted
+If money is deducted but the order is not confirmed, the amount is reversed automatically within 48 hours. If the reversal has not appeared after 48 hours, the customer should contact care with the transaction reference.

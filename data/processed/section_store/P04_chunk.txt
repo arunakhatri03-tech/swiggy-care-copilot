@@ -1,0 +1,6 @@
+Chunk ID: P04_chunk
+Policy ID: P04
+Title: Food Quality Complaints
+
+## P04 - Food Quality Complaints
+Complaints about cold, stale, spilled or unhygienic food must be raised within 1 hour of delivery. Verified complaints receive a refund of up to 100 percent of the affected item value and the restaurant is flagged for review.

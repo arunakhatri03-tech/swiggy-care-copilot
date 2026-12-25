@@ -1,0 +1,6 @@
+Chunk ID: P03_chunk
+Policy ID: P03
+Title: Missing or Wrong Items
+
+## P03 - Missing or Wrong Items
+A missing or incorrect item must be reported within 2 hours of delivery. Care will either refund the value of the affected item or arrange a replacement delivery, whichever the customer prefers.

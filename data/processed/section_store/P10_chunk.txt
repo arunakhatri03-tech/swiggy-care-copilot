@@ -1,0 +1,6 @@
+Chunk ID: P10_chunk
+Policy ID: P10
+Title: App Problems
+
+## P10 - App Problems
+For crashes, freezing or blank screens, customers should update the app to the latest version and clear its cache. If the problem continues, care logs a technical ticket and shares the ticket number.

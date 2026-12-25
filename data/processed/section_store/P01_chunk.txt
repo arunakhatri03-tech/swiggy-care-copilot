@@ -1,0 +1,6 @@
+Chunk ID: P01_chunk
+Policy ID: P01
+Title: Late Delivery Compensation
+
+## P01 - Late Delivery Compensation
+When an order arrives 30 minutes or more after the promised ETA, the customer receives a 50 INR wallet credit. When it arrives 60 minutes or more after the promised ETA, the credit is 100 INR. Credits are added automatically within 24 hours and do not need a request.

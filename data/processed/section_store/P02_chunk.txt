@@ -1,0 +1,6 @@
+Chunk ID: P02_chunk
+Policy ID: P02
+Title: Refund Timelines
+
+## P02 - Refund Timelines
+Approved refunds go back to the original payment method. Wallet refunds are instant, UPI refunds take 2 to 3 business days, and card refunds take 5 to 7 business days. Refund timelines start when the refund is approved, not when the order was placed.

@@ -1,0 +1,6 @@
+Chunk ID: P07_chunk
+Policy ID: P07
+Title: Order Cancellation
+
+## P07 - Order Cancellation
+An order can be cancelled free of charge within 60 seconds of placing it. After the restaurant accepts the order, a cancellation fee equal to 50 percent of the order value applies. Once the order is picked up it cannot be cancelled.

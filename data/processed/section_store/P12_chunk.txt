@@ -1,0 +1,6 @@
+Chunk ID: P12_chunk
+Policy ID: P12
+Title: Escalation
+
+## P12 - Escalation
+A ticket that stays unresolved for 48 hours is escalated to a senior care executive, who must respond within 24 hours. Orders flagged as high refund risk are reviewed by a human before any automatic rejection.

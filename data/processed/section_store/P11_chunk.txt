@@ -1,0 +1,6 @@
+Chunk ID: P11_chunk
+Policy ID: P11
+Title: Gold Membership Benefits
+
+## P11 - Gold Membership Benefits
+Gold members get free delivery on orders above 199 INR and priority handling of care tickets. Membership is granted to customers with 12 or more orders in the last 90 days.
