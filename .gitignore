@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Capstone backup and temporary files
+*.bak
+*_before_*.md
+*_before_*.pkl
+data/processed/parity_20_*.csv
+data/processed/benchmark_4000_output.csv
