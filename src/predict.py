@@ -26,8 +26,8 @@ def _prepare_features(orders, model_bundle):
         orders = orders.drop(columns=["refund_requested"])
 
     orders["order_date"] = pd.to_datetime(
-        orders["order_date"], errors="raise"
-    )
+         orders["order_date"], format="%Y-%m-%d", errors="raise"
+         )
 
     segments_path = ROOT / "data" / "processed" / "customer_segments.csv"
     customer_segments = pd.read_csv(segments_path)
